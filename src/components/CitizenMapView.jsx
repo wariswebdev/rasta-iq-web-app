@@ -104,7 +104,7 @@ export default function CitizenMapView({ roads: propsRoads, onRoadSelect }) {
         userTrustScore,
         roadsList,
       );
-      setLastAnalysis(result);
+      // setLastAnalysis(result); // Removing unused state
 
       // Find matched road and update map state
       const targetId =

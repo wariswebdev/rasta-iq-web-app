@@ -566,7 +566,5 @@ console.log(data.corridor.safetyScore, data.dispatchRecommendation);`;
       </div>
     </div>
   );
-      </div>
-    </div>
-  );
+
 }
